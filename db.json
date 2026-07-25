@@ -1,0 +1,172 @@
+{
+  "projects": [
+    {
+      "_id": "p1",
+      "title": "Vercel-Inspired Analytics Platform",
+      "description": "A premium, production-ready analytics suite featuring high-end visual dashboards, real-time charting, and secure API key provisioning.",
+      "category": "MERN Development",
+      "techStack": [
+        "React 19",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Recharts",
+        "Tailwind CSS"
+      ],
+      "imageUrl": "https://picsum.photos/seed/p1/800/500",
+      "gallery": [
+        "https://picsum.photos/seed/p1-1/800/500",
+        "https://picsum.photos/seed/p1-2/800/500",
+        "https://picsum.photos/seed/p1-3/800/500"
+      ],
+      "githubUrl": "https://github.com/awaismughaldev/vercel-analytics-clone",
+      "liveUrl": "https://vercel-analytics.example.com",
+      "details": "This analytics application simulates an enterprise tracker. The client dashboard displays real-time page loads, country-specific request distribution, API key generation gates, and interactive line/bar graphs designed using Recharts. Guarded securely with JSON Web Token-based cookies.",
+      "views": 125,
+      "downloads": 14
+    },
+    {
+      "_id": "p2",
+      "title": "Linear-Style Task Management Engine",
+      "description": "A fast, gorgeous visual tool to prioritize developer backlogs with keyboard shortcuts, multi-column dragging, and dark mode designs.",
+      "category": "React Development",
+      "techStack": [
+        "React 19",
+        "Framer Motion",
+        "Tailwind CSS",
+        "Local Storage",
+        "Express"
+      ],
+      "imageUrl": "https://picsum.photos/seed/p2/800/500",
+      "gallery": [
+        "https://picsum.photos/seed/p2-1/800/500",
+        "https://picsum.photos/seed/p2-2/800/500"
+      ],
+      "githubUrl": "https://github.com/awaismughaldev/linear-task-engine",
+      "liveUrl": "https://linear-tasks.example.com",
+      "details": "Designed utilizing Apple-level aesthetics, this interface allows high-speed task transitions, priority grouping, status badges, and localized state persistence. Utilizes Framer Motion for beautiful staggered entries.",
+      "views": 98,
+      "downloads": 0
+    },
+    {
+      "_id": "p3",
+      "title": "Cryptocurrency Multi-Exchange Terminal",
+      "description": "A high-frequency tracking console offering direct socket hookups to market prices, coin search, and personal transaction logs.",
+      "category": "Node.js APIs",
+      "techStack": [
+        "React 19",
+        "Node.js",
+        "Express",
+        "Tailwind CSS",
+        "Recharts"
+      ],
+      "imageUrl": "https://picsum.photos/seed/p3/800/500",
+      "gallery": [
+        "https://picsum.photos/seed/p3-1/800/500",
+        "https://picsum.photos/seed/p3-2/800/500"
+      ],
+      "githubUrl": "https://github.com/awaismughaldev/crypto-terminal",
+      "liveUrl": "https://crypto-terminal.example.com",
+      "details": "Implements proxy endpoints on the server side to fetch real-time CoinGecko API data without exposing any client API keys. Leverages server-side caches to avoid API rate limiting issues.",
+      "views": 154,
+      "downloads": 8
+    }
+  ],
+  "blogs": [
+    {
+      "_id": "b1",
+      "title": "How to Build High-Performance MERN Stack Applications in 2026",
+      "description": "Discover modern strategies including Vite chunk optimization, server-side indexing, and JWT-safe HTTP-Only cookies.",
+      "content": "Building for scale in 2026 demands faster load times and smaller bundles. In this article, we cover how to leverage Node's newest ESM native imports, configure Vite's build settings to code-split visual widgets, design robust database models inside Mongoose, and maintain a lightweight bundle size of less than 150kb for initial loading. We also detail why keeping sensitive JWTs inside secure HTTP-Only cookies prevents cross-site scripting vulnerabilities.",
+      "category": "MERN Development",
+      "imageUrl": "https://picsum.photos/seed/b1/800/500",
+      "readTime": "5 min read",
+      "date": "July 12, 2026",
+      "views": 240,
+      "comments": [
+        {
+          "name": "John Doe",
+          "text": "Incredible writeup! The code splitting tips worked wonders for my React app.",
+          "date": "July 14, 2026"
+        },
+        {
+          "name": "Sohail Shah",
+          "text": "Very helpful guide on security headers as well, thanks Awais!",
+          "date": "July 15, 2026"
+        }
+      ]
+    },
+    {
+      "_id": "b2",
+      "title": "Mastering Tailwind CSS 4.x & Motion: Premium Micro-Interactions",
+      "description": "A deep dive into crafting Vercel-like hover borders, glowing gradients, and magnetic button animations.",
+      "content": "Premium feel comes from interactions. In this article, we outline step-by-step methods to design an animated mouse-glow wrapper, build 3D tilt effects using plain JS mouse events, create glowing borders with CSS gradient masking, and craft magnetic button dynamics that pull towards the cursor. All styled seamlessly with utility classes in Tailwind CSS.",
+      "category": "React Development",
+      "imageUrl": "https://picsum.photos/seed/b2/800/500",
+      "readTime": "4 min read",
+      "date": "June 28, 2026",
+      "views": 185,
+      "comments": []
+    }
+  ],
+  "messages": [],
+  "visitors": [
+    {
+      "id": "e010877a-8d46-4a50-a9e9-b0f035f2213a",
+      "date": "2026-07-25",
+      "ip": "127.0.0.1",
+      "path": "/",
+      "device": "Desktop",
+      "country": "United Kingdom",
+      "source": "Direct",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Sa",
+      "timestamp": "2026-07-25T14:24:20.660Z"
+    },
+    {
+      "id": "6fdab663-3a05-4ad3-b573-69f04def57e1",
+      "date": "2026-07-25",
+      "ip": "127.0.0.1",
+      "path": "/@vite/client",
+      "device": "Desktop",
+      "country": "Germany",
+      "source": "Direct",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Sa",
+      "timestamp": "2026-07-25T14:24:20.948Z"
+    },
+    {
+      "id": "2d3a3e3c-de71-47d1-aabf-36f4f06d362a",
+      "date": "2026-07-25",
+      "ip": "127.0.0.1",
+      "path": "/@react-refresh",
+      "device": "Desktop",
+      "country": "Canada",
+      "source": "Direct",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Sa",
+      "timestamp": "2026-07-25T14:24:20.957Z"
+    },
+    {
+      "id": "9c48f486-fa26-457a-8a01-b5dd3f7b63c1",
+      "date": "2026-07-25",
+      "ip": "127.0.0.1",
+      "path": "/@react-refresh",
+      "device": "Desktop",
+      "country": "United Kingdom",
+      "source": "Direct",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Sa",
+      "timestamp": "2026-07-25T14:24:32.073Z"
+    },
+    {
+      "id": "36b1a4ab-bd9a-41c7-974e-7f6ebebc8d41",
+      "date": "2026-07-25",
+      "ip": "127.0.0.1",
+      "path": "/@vite/client",
+      "device": "Desktop",
+      "country": "United Arab Emirates",
+      "source": "Direct",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Sa",
+      "timestamp": "2026-07-25T14:24:32.081Z"
+    }
+  ],
+  "resumeViews": 0,
+  "downloads": 0
+}
